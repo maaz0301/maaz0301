@@ -30,11 +30,14 @@ Three years turning React, Node.js, and Python into shipped applications, with a
 
 | Project | Description |
 |---|---|
+| [Squadowl](https://github.com/maaz0301/Squadowl-web) ([app](https://github.com/maaz0301/Squadowl-App)) | Athlete assessment and team platform: React Native + Next.js on Supabase, Stripe Connect payments, AI player insights |
+| [TherapistCEU](https://therapistceu.com) ([repo](https://github.com/maaz0301/therapist-ceu)) | Paid, searchable directory of continuing-education courses for therapists: Next.js, Supabase, Stripe, admin tools |
 | [RAVER-AI](https://adplatform.raver.ai/) | AI-powered video generation platform — prompt-to-video pipeline at scale |
 | [FABRICARE](https://fabri-care.vercel.app/) | Twilio real-time calling paired with an OpenAI chatbot over a CMS |
 | [Shipera.AI](https://shipera-ai-app.vercel.app) | Freight RFP management SaaS for freight logistics |
 | [iVote Live](https://ivotelive.com/) | Live voting platform for virtual meetings and events |
 | [BrainDrive](https://community.braindrive.ai/) | Plugin-based, self-hosted personal AI system |
+| [NPW Contracting](https://npw.neuralogicgroup.com/) | AI digital employee for customer intake and support: voice/chat agent, Node.js API, React frontend |
 | [TryoutHQ](https://www.tryouthq.ca/teams) | Team/tryout management platform — web + React Native |
 
 More on the [portfolio](https://protfilio-olive.vercel.app).
