@@ -4,7 +4,7 @@ AI Full-Stack Developer — building the pipeline between a prompt and a product
 
 Three years turning React, Node.js, and Python into shipped applications, with a focus on wiring LLMs, RAG, and vector search into things real users touch every day. Currently building at **Ccript Agency**, Islamabad.
 
-**Portfolio:** [https://maazdev-nine.vercel.app/](https://maazdev-nine.vercel.app/)]
+**Portfolio:** [https://maazdev-nine.vercel.app/](https://maazdev-nine.vercel.app/)
 **Email:** maaz0301301@gmail.com
 **LinkedIn:** [muhammad-maaz-amjad](https://linkedin.com/in/muhammad-maaz-amjad-6052971ab)
 
